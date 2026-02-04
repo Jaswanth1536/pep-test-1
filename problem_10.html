@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unique User Profile Card</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #e0f7fa;
+    }
+
+    /* Card container */
+    .profile-card {
+      width: 360px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+      position: relative;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 35px rgba(0,0,0,0.2);
+    }
+
+    /* Top banner */
+    .banner {
+      background: linear-gradient(135deg, #ff6f61, #ff9a6c);
+      height: 100px;
+      position: relative;
+    }
+
+    /* Profile image overlay */
+    .profile-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      object-fit: cover;
+      position: absolute;
+      top: 50px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #fff;
+    }
+
+    /* User info */
+    .user-info {
+      padding: 80px 20px 20px; /* space for the image overlay */
+    }
+
+    .user-info h2 {
+      font-size: 22px;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .user-info p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    /* Info sections */
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      border-top: 1px solid #eee;
+      border-bottom: 1px solid #eee;
+      padding: 15px 0;
+      margin-bottom: 20px;
+    }
+
+    .stats div h3 {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 5px;
+    }
+
+    .stats div p {
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* Action button */
+    .profile-card button {
+      background: #ff6f61;
+      color: #fff;
+      border: none;
+      padding: 12px 35px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .profile-card button:hover {
+      background: #ff3b2f;
+      transform: scale(1.05);
+    }
+
+    /* Responsive */
+    @media(max-width: 400px){
+      .profile-card {
+        width: 90%;
+      }
+
+      .profile-card img {
+        width: 100px;
+        height: 100px;
+      }
+
+      .user-info h2 {
+        font-size: 20px;
+      }
+
+      .stats div h3 {
+        font-size: 14px;
+      }
+
+      .profile-card button {
+        padding: 10px 25px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile-card">
+    <div class="banner"></div>
+    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Profile Picture">
+    <div class="user-info">
+      <h2>Jane Smith</h2>
+      <p>Creative Designer & Illustrator. Loves to craft unique digital experiences.</p>
+    </div>
+
+    <div class="stats">
+      <div>
+        <h3>98</h3>
+        <p>Posts</p>
+      </div>
+      <div>
+        <h3>420</h3>
+        <p>Followers</p>
+      </div>
+      <div>
+        <h3>150</h3>
+        <p>Following</p>
+      </div>
+    </div>
+
+    <button>Follow</button>
+  </div>
+
+</body>
+</html>

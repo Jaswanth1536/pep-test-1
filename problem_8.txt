@@ -1,0 +1,3 @@
+sayHello is a function declaration, fully hoisted and can be called before definition and prints "Hello".
+sayHi is a function expression assigned to a var, only the variable declaration is hoisted (sayHi = undefined).
+Calling it before assignment gives TypeError: sayHi is not a function.
